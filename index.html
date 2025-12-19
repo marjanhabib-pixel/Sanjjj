@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>San 🤍 Urbee</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Georgia", serif;
+    }
+
+    body {
+      background: linear-gradient(#fdf6f9, #eef3ff);
+      color: #3f3f3f;
+      overflow-x: hidden;
+    }
+
+    .flag {
+      position: fixed;
+      top: 10%;
+      left: -250px;
+      width: 150px;
+      opacity: 0.9;
+      animation: fly 15s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes fly {
+      from { left: -250px; }
+      to { left: 110%; }
+    }
+
+    header {
+      text-align: center;
+      padding: 90px 20px 50px;
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: normal;
+    }
+
+    header p {
+      margin-top: 12px;
+      font-style: italic;
+      opacity: 0.85;
+    }
+
+    section {
+      padding: 60px 10%;
+      position: relative;
+      z-index: 1;
+    }
+
+    .letter {
+      background: white;
+      padding: 45px;
+      border-radius: 22px;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+      line-height: 1.9;
+      font-size: 1.05rem;
+    }
+
+    h2 {
+      font-weight: normal;
+      margin-bottom: 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 16px;
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.08) rotate(2deg);
+    }
+
+    .friendship-path {
+      position: relative;
+      height: 500px;
+      margin-top: 40px;
+    }
+
+    .friendship-path h2 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .path-line {
+      position: absolute;
+      top: 50%;
+      width: 100%;
+      height: 4px;
+      background: repeating-linear-gradient(
+        90deg,
+        #a86fa3,
+        #a86fa3 10px,
+        transparent 10px,
+        transparent 20px
+      );
+      transform: rotate(-10deg);
+    }
+
+    .memory {
+      position: absolute;
+      background: #fff0f8;
+      padding: 10px 16px;
+      border-radius: 16px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+      100% { transform: translateY(0); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+
+    .floating-message {
+      position: absolute;
+      font-weight: bold;
+      pointer-events: none;
+      transition: transform 1s ease-out, opacity 1s ease-out;
+      z-index: 1000;
+    }
+  </style>
+</head>
+
+<body>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Flag_of_Australia.svg" class="flag">
+
+<header>
+  <h1>San 🤍</h1>
+  <p>From next door to Sydney — and still my person.</p>
+</header>
+
+<section>
+  <div class="letter">
+    <p>
+      Dear San,<br><br>
+
+      As Sydney awaits you with open arms and abundant opportunities,
+      I want to take a moment to let you know how proud I am of you.
+      You have always been the brightest when it came to academics and
+      one of the most influential people in my life.
+      Even though the last few months were not easy for us,
+      nothing can diminish the love I have for you.
+      <br><br>
+
+      From running around the house doing hurupuri until we were breathless,
+      to prank calling people at sleepovers while I, as usual, fell asleep first.
+      From sneaking into a neighbour’s house just to steal WiFi.
+      <br><br>
+
+      When Sydney feels too far and homesickness hits hard,
+      I will be here.
+      Every time.
+      <br><br>
+
+      February is just a month.
+      You are forever my precious Shayla.
+      <br><br>
+
+      Love,<br>
+      Urbee
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>A walk down memory lane </h2>
+  <div class="gallery">
+    <img src="photo9.jpg">
+    <img src="photo2.jpg">
+    <img src="photo3.jpg">
+    <img src="photo4.jpg">
+    <img src="photo6.jpg">
+    <img src="photo8.jpg">
+    <img src="photo1.jpg">
+    <img src="photo10.jpg">
+  </div>
+</section>
+
+<section class="friendship-path">
+  <h2>Our Friendship Journey </h2>
+  <div class="path-line"></div>
+
+  <div class="memory" style="top:25%; left:5%;">We lived in Navana together</div>
+  <div class="memory" style="top:40%; left:25%;">We became super crafty </div>
+  <div class="memory" style="top:55%; left:40%;">You tolerated me</div>
+  <div class="memory" style="top:30%; left:55%;">We danced to Fule Fule Dhole Dhole</div>
+  <div class="memory" style="top:50%; left:70%;">We went to Art school together</div>
+  <div class="memory" style="top:35%; left:85%;">We exchanged storybooks</div>
+  <div class="memory" style="top:60%; left:90%;">We fought</div>
+  <div class="memory" style="top:70%; left:50%;">Our friendship kept growing stronger</div>
+</section>
+
+<footer>
+  Made with a lot of love.
+</footer>
+
+<script>
+  const messages = [
+    "Our future data analyst",
+    "Hope u get rich soon",
+    "An Aussie in the making",
+    "My Sun has risen"
+  ];
+
+  const colors = ["#FFB6C1","#FFDAB9","#E6E6FA","#B0E0E6"];
+
+  document.addEventListener("click", e => {
+    const msg = document.createElement("div");
+    msg.className = "floating-message";
+    msg.innerText = messages[Math.floor(Math.random()*messages.length)];
+    msg.style.color = colors[Math.floor(Math.random()*colors.length)];
+    msg.style.left = e.pageX + "px";
+    msg.style.top = e.pageY + "px";
+    document.body.appendChild(msg);
+
+    setTimeout(() => {
+      msg.style.transform = "translateY(-50px)";
+      msg.style.opacity = 0;
+    }, 10);
+
+    setTimeout(() => msg.remove(), 1100);
+  });
+</script>
+
+</body>
+</html>
